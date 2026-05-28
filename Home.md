@@ -30,6 +30,8 @@ ZanyonLocker™ is categorized as a security privacy utility. Its development is
 * **v1.3.0:** Current Stable Release.
 * **v1.4.0:** In-development phase (Integrating installation directory standardization).
 
+
+## ZanyonLocker™ vs. 7-Zip: The Competition
 I know, I know, this sounds crazy, but yes—ZanyonLocker™ is a competitor to 7-Zip. Both 7-Zip and ZanyonLocker™ are able to encrypt files, but here's the part where it becomes a competitor: **Microsoft added a feature that you can decrypt/decompress 7-Zip .7z files without having the 7-Zip software installed. I want ZanyonLocker™ to gain popularity and then maybe Microsoft will add a feature in Windows 11 to "Encrypt/Decrypt with ZanyonLocker™" feature in the right-click context menu for .zanyon files without you needing to have ZanyonLocker™ installed.**
 
 
