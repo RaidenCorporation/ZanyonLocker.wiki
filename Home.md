@@ -27,8 +27,8 @@ ZanyonLocker™ is categorized as a security privacy utility. Its development is
 * **Liability:** Software is provided "as-is." Raiden Corporation assumes no liability for data loss resulting from user error or loss of the Master Key.
 
 ## 6. Version History
-* **v1.3.0:** Current Stable Release.
-* **v1.4.0:** In-development phase (Integrating installation directory standardization).
+* **v3.0.0:** Current Stable Release.
+* **v4.0.0:** In-development phase (Integrating installation directory standardization).
 
 
 ## ZanyonLocker™ vs. 7-Zip: The Competition
